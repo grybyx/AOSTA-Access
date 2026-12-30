@@ -1,0 +1,9 @@
+# build output, game files and local data
+build/
+*.dll
+*.exe
+*.log
+*.zip
+levels.txt
+*.json
+!scene/catalog.json
